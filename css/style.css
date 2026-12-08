@@ -446,6 +446,13 @@ page-header .container::after {
     margin: 0 auto;
 }
 
+.team-item img[src*=".jpg"],
+.team-item img[src*=".png"] {
+    background: #ffffff;
+    padding: 10px;
+    border-radius: 4px;
+}
+
 .team-item:hover img {
     transform: scale(1.08);
 }
