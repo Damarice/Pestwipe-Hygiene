@@ -444,6 +444,11 @@ page-header .container::after {
     transition: .10s;
     display: block;
     margin: 0 auto;
+    filter: brightness(0) saturate(100%);
+}
+
+.team-item img[src*=".svg"] {
+    filter: brightness(0) saturate(100%);
 }
 
 .team-item:hover img {
