@@ -447,7 +447,8 @@ page-header .container::after {
 }
 
 .team-item img[src*=".jpg"],
-.team-item img[src*=".png"] {
+.team-item img[src*=".png"],
+.team-item img[src*=".svg"] {
     background: #ffffff;
     padding: 10px;
     border-radius: 4px;
