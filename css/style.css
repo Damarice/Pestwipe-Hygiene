@@ -419,36 +419,63 @@ page-header .container::after {
 }
 
 /*** Team ***/
+.team-item {
+    overflow: hidden;
+}
+
+.team-item .position-relative {
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f8f8f8;
+}
+
 .team-item img {
+    max-height: 120px;
+    width: auto;
+    object-fit: contain;
     transition: .10s;
 }
 
 .team-item:hover img {
-    transform: scale(1.1);
+    transform: scale(1.05);
 }
 
 .team-item .team-text {
-    height: 90px;
+    height: 70px;
     overflow: hidden;
+    padding: 0;
 }
 
 .team-item .team-text .bg-light,
 .team-item .team-text .bg-primary {
     position: relative;
-    height: 90px;
+    height: 70px;
     display: flex;
     align-items: center;
     justify-content: center;
     flex-direction: column;
     transition: .10s;
+    padding: 8px;
+}
+
+.team-item .team-text .bg-light h5 {
+    font-size: 14px;
+    line-height: 1.2;
+}
+
+.team-item .team-text .bg-light small {
+    font-size: 12px;
 }
 
 .team-item .team-text .bg-primary {
     flex-direction: row;
+    padding: 5px;
 }
 
 .team-item:hover .team-text .bg-light {
-    margin-top: -90px;
+    margin-top: -70px;
 }
 
 .team-item .team-text .bg-primary .btn {
@@ -459,6 +486,12 @@ page-header .container::after {
 .team-item .team-text .bg-primary .btn:hover {
     color: #FFFFFF;
     background: var(--secondary)
+}
+
+.team-item .team-text .bg-primary .btn-square {
+    width: 30px;
+    height: 30px;
+    margin: 0 2px !important;
 }
 
 /*** Testimonial ***/
